@@ -1,0 +1,51 @@
+{
+  "schema": "coraos.app.v1",
+  "id": "qqvideo",
+  "name": "腾讯视频",
+  "description": "极光视界，剧集选集、花絮预告与第一方 DRM 原生底层解码播放，全程不跳转网页。",
+  "category": "流媒体",
+  "version": "1.0.0",
+  "author": "xpfyg",
+  "license": "GPL-3.0-or-later",
+  "tint": "#1684FC",
+  "runtime": "cora-react",
+  "entry": "dist/bundle.js",
+  "style": "dist/style.css",
+  "icon": "assets/bg.svg",
+  "iconLayers": [
+    {
+      "src": "assets/bg.svg",
+      "depth": 0
+    },
+    {
+      "src": "assets/mid.svg",
+      "depth": 0.45
+    },
+    {
+      "src": "assets/front.svg",
+      "depth": 1
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "腾讯视频",
+      "description": "极光视界 · 剧集选集与原生解码内核。",
+      "category": "外部视频"
+    },
+    "zh-TW": {
+      "name": "騰訊視頻",
+      "description": "極光視界 · 劇集選集與原生解碼核心。",
+      "category": "外部影音"
+    },
+    "en": {
+      "name": "Tencent Video",
+      "description": "Aurora cinema view with episode picker & native playback kernel.",
+      "category": "Streaming"
+    },
+    "ja": {
+      "name": "Tencent Video",
+      "description": "高画質シネマ UI＆ネイティブデコード再生対応。",
+      "category": "動画配信"
+    }
+  }
+}
