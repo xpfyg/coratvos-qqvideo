@@ -1,10 +1,10 @@
 {
-  "schema": "coraos.app.v1",
+  "schema": "coraos.app.v2",
   "id": "qqvideo",
   "name": "腾讯视频",
   "description": "极光视界，剧集选集、花絮预告与第一方 DRM 原生底层解码播放，全程不跳转网页。",
   "category": "流媒体",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "xpfyg",
   "license": "GPL-3.0-or-later",
   "tint": "#1684FC",
@@ -26,6 +26,23 @@
       "depth": 1
     }
   ],
+  "drmProvider": "server/drmProvider.cjs",
+  "mediaProxy": {
+    "imageHosts": [
+      "qpic.cn",
+      "gtimg.cn"
+    ],
+    "mediaHosts": [
+      "qq.com",
+      "gtimg.com"
+    ],
+    "defaultMediaMime": "video/mp4",
+    "headers": {
+      "Referer": "https://v.qq.com/",
+      "Origin": "https://v.qq.com",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
   "i18n": {
     "zh-CN": {
       "name": "腾讯视频",
